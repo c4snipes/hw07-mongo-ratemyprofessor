@@ -1,0 +1,207 @@
+/* Global Reset/Box-Sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body & Global */
+body {
+  font-family: 'United Sans Cond', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #F2F2F2;
+  color: #77777A;
+  line-height: 1.5;
+  padding: 20px;
+}
+
+/* Header / Branding */
+header {
+  background-color: #B20A38;
+  color: #fff;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  background-image: url('images/uindy_logo.png'); /* Replace with actual path */
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
+
+header h1 {
+  font-family: 'Clarke', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Navigation Menu */
+nav {
+  margin-bottom: 20px;
+}
+nav a {
+  margin-right: 15px;
+  font-weight: bold;
+  color: #B20A38;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+table th {
+  background-color: #B20A38;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+table tr:hover {
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+/* Form Styles */
+form {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: 'United Sans Cond', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #B20A38;
+  box-shadow: 0 0 5px rgba(178, 10, 56, 0.5);
+}
+button {
+  background-color: #B20A38;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: 'United Sans Cond', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+button:hover {
+  background-color: #8C082E;
+  transform: translateY(-2px);
+}
+
+/* Star Rating (5 stars, 1 point each) */
+.star-rating {
+  direction: rtl;
+  display: inline-block;
+  font-size: 30px;
+  padding: 5px;
+}
+.star-rating input[type="radio"] {
+  display: none;
+}
+.star-rating label {
+  color: #ccc;
+  cursor: pointer;
+  padding: 0 3px;
+  transition: transform 0.2s ease, color 0.2s ease;
+  position: relative;
+}
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: gold;
+  transform: scale(1.2);
+}
+.star-rating input[type="radio"]:checked ~ label {
+  color: gold;
+}
+
+/* Star Rating Preview */
+#starPreview {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 16px;
+  color: #1A1A1A;
+}
+
+/* Utility Classes */
+.error {
+  color: #B20A38;
+  font-weight: bold;
+}
+.success {
+  color: #1A1A1A;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  color: #77777A;
+  font-size: 0.9rem;
+}
+  
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  .container {
+    padding: 15px;
+    margin: 10px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  table, form {
+    font-size: 0.9rem;
+  }
+  .star-rating {
+    font-size: 24px;
+  }
+}
