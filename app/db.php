@@ -1,14 +1,8 @@
 <?php
-session_start();  
-$dsn = 'mysql:host=localhost;dbname=RateMyProfessor';
-$username = 'root';
-$password = '';
+require '/var/www/vendor/autoload.php';
 
-try {
-    // Using positional arguments for broader compatibility:
-    $pdo = new PDO(dsn: $dsn, username: $username, password: $password);
-    $pdo->setAttribute(attribute: PDO::ATTR_ERRMODE, value: PDO::ERRMODE_EXCEPTION);
-} catch (PDOException $e) {
-    die("Database connection failed: " . $e->getMessage());
-}
+$connection = new MongoDB\Client("mongodb://root:mongopwd@mongo:27017");
+
+$db = $connection->rateProfessor;
+
 ?>
